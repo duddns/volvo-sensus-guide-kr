@@ -17,6 +17,7 @@ section,header,footer{padding:clamp(40px,6vw,76px) max(5vw,16px)}
 section>*,header>*,footer>*{max-width:1080px;margin-inline:auto}
 h1{font-size:clamp(33px,5.4vw,52px);line-height:1.18;margin:0 0 18px;letter-spacing:-.02em}
 h2{font-size:clamp(26px,3.6vw,36px);line-height:1.25;margin:0 auto 12px;letter-spacing:-.02em}
+.three.trio{gap:14px}.trio small{color:var(--soft);font-size:14px}
 .sub{font-size:clamp(22px,2.8vw,28px);margin-top:48px}
 h3{font-size:19px;line-height:1.4;margin:0 0 6px}
 p{margin:0 0 14px;max-width:44em}section>p,footer>p{max-width:1080px;margin-inline:auto}
@@ -84,9 +85,9 @@ dl{grid-template-columns:1fr}
 <div class="apps"><div class="box"><h3>Lysview</h3><p>원본 앱. 영어로 되어 있으며, 아래 두 앱이 여기서 갈라져 나왔습니다.</p></div><div class="box"><h3>Sensus Play</h3><p>한국어 앱. Lysview에 한국용 편의 기능을 더했습니다.</p></div><div class="box"><h3>CarPlay Full</h3><p>영어 앱. Lysview 초기 버전에서 나왔고, 카플레이 전체 화면에 집중했습니다.</p></div></div></div>
 <h2 class="sub" id="homebrew">Homebrew, Homebrew Repo, Homebrew KR의 차이</h2>
 <p>Homebrew와 Homebrew KR은 차에 설치하는 앱스토어이고, Homebrew Repo는 그 앱스토어가 보여 주는 앱 목록입니다. 앱스토어는 둘 중 하나만 설치하며, 어느 쪽이든 차 화면에는 Homebrew라는 이름으로 나옵니다.</p>
-<div class="three"><div><h3>Homebrew</h3><p>처음 만들어진 원본 앱스토어입니다. 설치하면 Homebrew Repo에 있는 앱이 나옵니다. 한국어 메뉴는 없습니다.</p></div>
-<div><h3>Homebrew Repo</h3><p>앱 목록과 설치 파일을 모아 둔 인터넷 저장소입니다. 차에 따로 설치하는 것이 아닙니다. CarPlay Full과 Lysview, 날씨, 게임 등이 있고 Sensus Play는 없습니다.</p></div>
-<div><h3>Homebrew KR</h3><p>Homebrew를 한국 사용자에 맞게 바꾼 앱스토어입니다. Sensus Play가 있는 한국용 목록과 Homebrew Repo를 함께 보여 줍니다. <span style="white-space:nowrap">1.7.0부터</span> 한국어 메뉴가 있습니다.</p></div></div>
+<div class="three trio"><div class="box y"><small>차에 설치</small><h3>Homebrew</h3><p>원본 앱스토어. Homebrew Repo의 앱이 나오고, 한국어 메뉴는 없습니다.</p></div>
+<div class="box"><small>인터넷에 있음</small><h3>Homebrew Repo</h3><p>앱 목록과 설치 파일을 모아 둔 곳. Sensus Play는 없습니다.</p></div>
+<div class="box y"><small>차에 설치</small><h3>Homebrew KR</h3><p>한국용 앱스토어. Homebrew Repo의 앱에 Sensus Play가 더 나오고, 한국어 메뉴가 있습니다.</p></div></div>
 <p style="margin-top:22px">Sensus Play를 쓸 분은 Homebrew KR을 설치하면 됩니다. 원본 Homebrew를 이미 설치했다면 저장소 메뉴에서 tykim3493/SPAppstore-KR을 추가해도 Sensus Play가 나옵니다. 같은 앱이라도 목록마다 버전이 다를 수 있으니 설치하기 전에 버전을 확인하세요.</p>
 <h2 class="sub" id="openihu">OpenIHU는 앱이 아니라 개발자 모임입니다</h2>
 <p>볼보는 Sensus에 있던 날씨, 지역 검색 같은 인터넷 앱을 종료했고 대신할 앱도 내놓지 않았습니다. OpenIHU는 그런 앱을 직접 만들려고 모인 비영리 개발자 커뮤니티입니다. 볼보와는 관계가 없습니다.</p>
