@@ -79,7 +79,8 @@ dl{grid-template-columns:1fr}
 </div>
 <div class="three"><div><h3>단순히 늘린 화면이 아닙니다</h3><p>아이폰이 처음부터 큰 화면용으로 만들기 때문에 지도와 목록이 더 많이 보입니다.</p></div>
 <div><h3>바꾼 크기는 임시로만 남습니다</h3><p>차의 원래 프로그램 파일은 고치지 않습니다. 앱 없이 화면 장치가 다시 시작되면 순정 크기로 돌아옵니다.</p></div>
-<div><h3>모르는 버전이면 건드리지 않습니다</h3><p>앱은 차에 들어 있는 카플레이 버전을 먼저 확인합니다. 지원하지 않는 버전이면 안내만 보여 주고 순정 그대로 둡니다.</p></div></div></section>
+<div><h3>모르는 버전이면 건드리지 않습니다</h3><p>앱은 차에 들어 있는 카플레이 버전을 먼저 확인합니다. 지원하지 않는 버전이면 안내만 보여 주고 순정 그대로 둡니다.</p></div></div>
+<p style="margin-top:22px"><a href="#detail">더 자세한 동작 원리 보기</a></p></section>
 
 <section id="openihu"><h2>OpenIHU는 앱이 아니라 개발자 모임입니다</h2>
 <p>볼보는 Sensus(차량 화면 시스템의 이름)에 있던 날씨, 지역 검색 같은 인터넷 앱을 종료했고 대신할 앱도 내놓지 않았습니다. OpenIHU는 그런 앱을 직접 만들려고 모인 비영리 개발자 커뮤니티입니다. 볼보와는 관계가 없습니다.</p>
@@ -145,6 +146,29 @@ dl{grid-template-columns:1fr}
 <div><dt>후방 카메라나 전화는 그대로 되나요?</dt><dd>차의 후방 카메라와 전화가 우선 표시되고, 끝나면 카플레이로 돌아오도록 만들어져 있습니다. 다만 이때 문제가 생겼다는 제보가 있으니 주차 상태에서 먼저 확인하세요.</dd></div>
 <div><dt>궁금한 점은 어디에 물어보나요?</dt><dd>Sensus Play는 <a href="https://tykim3493.github.io/SPAppstore-KR/feedback.html">홈페이지 게시판</a>에 글을 남기면 제작자가 답변합니다.</dd></div>
 </dl></section>
+
+<section id="detail"><h2>전체 화면이 동작하는 원리</h2>
+<p>원리가 궁금한 분을 위한 설명입니다. 몰라도 앱을 설치하고 사용하는 데는 문제가 없습니다. 여기서 "전체 화면 앱"은 Sensus에 따로 설치하는 Sensus Play, Lysview, CarPlay Full, Android Auto+를 말합니다.</p>
+<p>카플레이와 안드로이드 오토 모두 폰이 화면을 그려 영상으로 보내고, 차는 그 영상을 보여 줍니다. 화면을 터치하면 차가 터치한 위치를 폰에 보냅니다. 다른 점은 폰과 통신하는 프로그램입니다.</p>
+<table class="stack"><thead><tr><th>구분</th><th>카플레이</th><th>안드로이드 오토</th></tr></thead><tbody>
+<tr><th scope="row">차량 순정 프로그램</th><td data-l="카플레이">DiPO.exe</td><td data-l="안드로이드 오토">AndroidAuto.exe</td></tr>
+<tr><th scope="row">전체 화면 앱</th><td data-l="카플레이">Sensus Play, Lysview, CarPlay Full</td><td data-l="안드로이드 오토">Sensus Play, Lysview, Android Auto+</td></tr>
+<tr><th scope="row">차량 순정 프로그램을 사용하는지</th><td data-l="카플레이">그대로 사용함</td><td data-l="안드로이드 오토">사용하지 않음 (전체 화면 앱이 켜진 동안 폰 연결을 막음)</td></tr>
+<tr><th scope="row">화면 크기를 알려 주는 쪽</th><td data-l="카플레이">DiPO.exe (전체 화면 앱이 크기 값을 미리 바꿔 둠)</td><td data-l="안드로이드 오토">전체 화면 앱</td></tr>
+<tr><th scope="row">영상을 받는 쪽</th><td data-l="카플레이">DiPO.exe</td><td data-l="안드로이드 오토">전체 화면 앱</td></tr>
+<tr><th scope="row">영상을 보여 주는 쪽</th><td data-l="카플레이">전체 화면 앱</td><td data-l="안드로이드 오토">전체 화면 앱</td></tr>
+<tr><th scope="row">터치한 위치를 보내는 쪽</th><td data-l="카플레이">DiPO.exe</td><td data-l="안드로이드 오토">전체 화면 앱</td></tr>
+<tr><th scope="row">처음 만든 곳</th><td data-l="카플레이">Lysview</td><td data-l="안드로이드 오토">Android Auto+</td></tr>
+</tbody></table>
+<p style="margin-top:22px">카플레이는 차량 순정 프로그램이 통신을 계속 맡기 때문에, 전체 화면 앱이 그 프로그램의 크기 값을 바꿔야 합니다. 안드로이드 오토는 전체 화면 앱이 직접 통신하므로 이 과정이 필요 없습니다.</p>
+<h2 class="sub">카플레이의 크기 값을 바꾸는 순서</h2>
+<p>아래 순서는 모두 전체 화면 앱이 차에서 실행되는 동안 처리합니다.</p>
+<ol><li><div><h3>찾기</h3>실행 중인 DiPO.exe를 찾습니다.</div></li>
+<li><div><h3>버전 확인</h3>코드의 체크섬(내용이 같은지 비교하는 값)을 계산해, 개발자가 분석한 버전과 같은지 봅니다.</div></li>
+<li><div><h3>위치 찾기</h3>개발자가 미리 알아낸 메모리 주소를 따라가 화면 크기가 저장된 곳을 찾습니다.</div></li>
+<li><div><h3>값 확인</h3>그 자리에 순정 크기인 748&nbsp;×&nbsp;480이 있는지 봅니다.</div></li>
+<li><div><h3>변경</h3>748&nbsp;×&nbsp;856으로 바꿉니다. 다음에 연결되는 아이폰부터 이 크기를 전달받습니다.</div></li></ol>
+<p>2번이나 4번에서 예상과 다르면 아무것도 바꾸지 않습니다. 바꾸는 것은 메모리에 있는 값뿐이고, 차에 저장된 DiPO.exe 파일은 그대로입니다.</p></section>
 
 <section id="words"><h2>자주 나오는 용어</h2><dl class="gl">
 <div><dt>Sensus(센서스)</dt><dd>볼보의 화면 시스템 이름. 내비게이션, 음악, 공조, 설정을 담당합니다.</dd></div>
