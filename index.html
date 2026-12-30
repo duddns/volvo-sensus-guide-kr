@@ -56,7 +56,7 @@ dl{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}dt{f
 .gl{grid-template-columns:repeat(3,1fr);gap:20px 36px}.gl dt{font-size:16px}.gl dd{font-size:15px;color:var(--soft)}
 @media(max-width:820px){.hero{grid-template-columns:1fr}.pair{max-width:460px;width:100%;margin-inline:auto}.three,.gl{grid-template-columns:1fr;gap:20px}
 .flow{grid-template-columns:1fr;gap:26px}.flow b.k{margin-bottom:-14px}.flow b.k:not(:first-child){margin-top:12px}.flow div:not(.f)::before{left:50%;top:-20px;margin:0 0 0 -8px;transform:rotate(90deg)}
-.tree{grid-template-columns:1fr;gap:34px}.col+.col .cap::before{content:none}
+.tree{grid-template-columns:1fr;gap:34px}.apps{grid-auto-rows:auto}.col+.col .cap::before{content:none}
 ol{grid-template-columns:1fr;gap:16px}ol li{display:grid;grid-template-columns:2em 1fr}ol li>div{grid-column:2}
 dl{grid-template-columns:1fr}
 .yr{grid-template-columns:repeat(8,1fr);font-size:13px;margin-top:16px}.yr b{grid-column:1/-1;font-size:16px}.yr b:empty{display:none}.yr .h{font-size:13px}}
@@ -88,14 +88,15 @@ dl{grid-template-columns:1fr}
 <div><h3>차에 설치할 것은 없습니다</h3><p>개발자를 위한 자료라서, 앱을 쓰기만 할 분은 이름만 알아 두면 됩니다.</p></div></div></section>
 
 <section id="names"><h2>Homebrew는 앱스토어, Sensus Play는 앱입니다</h2>
-<p>이름이 많아서 어려워 보이지만 역할은 두 가지뿐입니다. 먼저 차에 앱스토어를 넣고, 그 안에서 카플레이 앱을 하나 골라 설치합니다.</p>
+<p>이름이 많아서 어려워 보이지만 역할은 두 가지뿐입니다. 먼저 차에 앱스토어를 넣고, 그 안에서 전체 화면 앱을 하나 골라 설치합니다.</p>
 <div class="tree"><div class="col"><p class="cap"><b>1. 앱스토어를 차에 넣고</b><small>처음 한 번, USB로 설치합니다</small></p><div class="apps"><div class="box"><h3>Homebrew</h3><p>원본 앱스토어. 앱을 설치하고, 업데이트하고, 지울 때 씁니다. 한국어 메뉴는 없습니다.</p></div>
 <div class="box"><h3>Homebrew Repo</h3><p>앱 목록과 설치 파일을 모아 둔 인터넷 저장소. 차에 설치하는 것이 아닙니다.</p></div>
 <div class="box kr"><h3>Homebrew KR</h3><p>한국용 앱스토어. Homebrew Repo의 앱에 Sensus Play가 더 나오고, 한국어 메뉴가 있습니다.</p></div></div></div>
-<div class="col"><p class="cap"><b>2. 앱스토어에서 카플레이 앱을 설치</b><small>셋 중 하나만, 차 화면에서 설치합니다</small></p><div class="apps"><div class="box"><h3>Lysview</h3><p>원본 앱. 영어로 되어 있으며, 아래 두 앱이 여기서 갈라져 나왔습니다.</p></div>
-<div class="box"><h3>CarPlay Full</h3><p>영어 앱. Lysview 초기 버전에서 나왔고, 카플레이 전체 화면에 집중했습니다.</p></div>
-<div class="box kr"><h3>Sensus Play</h3><p>한국어 앱. Lysview에 한국용 편의 기능을 더했습니다.</p></div></div></div></div>
-<p style="margin-top:26px">색칠한 두 가지가 한국 사용자용입니다. Sensus Play를 쓸 분은 Homebrew KR을 설치하면 됩니다. 앱스토어만 넣어서는 카플레이가 커지지 않으니, 그다음 카플레이 앱을 설치해야 합니다.</p>
+<div class="col"><p class="cap"><b>2. 앱스토어에서 전체 화면 앱을 설치</b><small>넷 중 하나만, 차 화면에서 설치합니다</small></p><div class="apps"><div class="box"><h3>Lysview</h3><p>카플레이와 안드로이드 오토가 모두 되는 영어 앱. CarPlay Full과 Sensus Play가 여기서 나왔습니다.</p></div>
+<div class="box"><h3>CarPlay Full</h3><p>카플레이만 되는 영어 앱. Lysview에서 카플레이만 남겨 만들었습니다.</p></div>
+<div class="box"><h3>Android Auto+</h3><p>안드로이드 오토만 되는 영어 앱. Lysview와 Sensus Play의 안드로이드 오토가 여기서 나왔습니다.</p></div>
+<div class="box kr"><h3>Sensus Play</h3><p>카플레이와 안드로이드 오토가 모두 되는 한국어 앱. Lysview에 한국용 편의 기능을 더했습니다.</p></div></div></div></div>
+<p style="margin-top:26px">색칠한 두 가지가 한국 사용자용입니다. Sensus Play를 쓸 분은 Homebrew KR을 설치하면 됩니다. 앱스토어만 넣어서는 카플레이가 커지지 않으니, 그다음 전체 화면 앱을 설치해야 합니다.</p>
 <p>앱스토어는 Homebrew와 Homebrew KR 중 하나만 설치하며, 어느 쪽이든 차 화면에는 Homebrew라는 이름으로 나옵니다. 원본 Homebrew를 이미 설치했다면 저장소 메뉴에서 tykim3493/SPAppstore-KR을 추가해도 Sensus Play가 나옵니다. 같은 앱이라도 목록마다 버전이 다를 수 있으니 설치하기 전에 버전을 확인하세요.</p></section>
 
 <section id="mycar"><h2>9인치 세로 화면이 있는 2016~2022년식이 대상입니다</h2>
@@ -106,10 +107,10 @@ dl{grid-template-columns:1fr}
 <div><h3>순정 카플레이가 먼저 되어야 합니다</h3><p>이 앱들은 차에 있는 카플레이를 크게 보여 줍니다. 카플레이가 없는 차에 새로 만들어 주지는 않습니다.</p></div>
 <div><h3>연식이 맞아도 안 될 수 있습니다</h3><p>같은 IHU 3.2라도 차 안의 카플레이 버전이 다르면 지원되지 않을 수 있습니다. 실제로 그런 제보가 있으며, 정확한 결과는 설치해 봐야 알 수 있습니다.</p></div></div></section>
 
-<section id="apps"><h2>카플레이 앱은 하나만 설치합니다</h2>
-<p>세 앱은 차의 같은 부분을 사용합니다. 함께 설치하면 서로 방해해서 연결이 끊기거나 화면이 제대로 나오지 않을 수 있습니다.</p>
-<table class="stack"><thead><tr><th>앱</th><th>이런 분께 맞습니다</th><th>계기판 지도</th><th>안드로이드폰</th><th>언어</th></tr></thead><tbody id="tb"></tbody></table>
-<p class="note" style="margin-top:16px">확인한 버전: Sensus Play 2.2.11, CarPlay Full 0.6.11, Lysview 2.1.0. 계기판 지도는 12.3인치 디지털 계기판이 있는 차에서만 나옵니다. 처음에는 끄고 쓰다가, 화면이 안정적인지 확인한 뒤 켜 보는 편이 좋습니다.</p>
+<section id="apps"><h2>전체 화면 앱은 하나만 설치합니다</h2>
+<p>네 앱은 차의 같은 부분을 사용합니다. 함께 설치하면 서로 방해해서 연결이 끊기거나 화면이 제대로 나오지 않을 수 있습니다.</p>
+<table class="stack"><thead><tr><th>앱</th><th>이런 분께 맞습니다</th><th>아이폰</th><th>안드로이드폰</th><th>계기판 지도</th><th>언어</th></tr></thead><tbody id="tb"></tbody></table>
+<p class="note" style="margin-top:16px">확인한 버전: Sensus Play 2.2.11, CarPlay Full 0.6.11, Android Auto+ 3.6.0, Lysview 2.1.0. 계기판 지도는 12.3인치 디지털 계기판이 있는 차에서만 나옵니다. 처음에는 끄고 쓰다가, 화면이 안정적인지 확인한 뒤 켜 보는 편이 좋습니다.</p>
 <p><b>Lysview에서 계기판 지도가 빠졌습니다.</b> 이전 버전에는 있었지만 2.1.0에서 없어졌습니다. 같은 제작자가 계기판 지도가 되는 유료 앱 Northdial을 따로 내놓았기 때문에, 이 기능을 유료 앱으로 옮긴 것으로 보입니다. 다만 제작자가 이유를 밝히지는 않아 추정입니다.</p></section>
 
 <section id="install"><h2>USB는 처음 한 번만 씁니다</h2>
@@ -117,8 +118,8 @@ dl{grid-template-columns:1fr}
 <ol><li><div><h3>USB에 파일 담기</h3>컴퓨터에서 USB를 FAT32 형식으로 만들고 Homebrew 설치 파일 하나만 넣습니다.</div></li>
 <li><div><h3>차에 꽂고 수락</h3>주차한 상태에서 꽂으면 업데이트 안내가 나옵니다. Gracenote라는 이름으로 나올 수 있습니다.</div></li>
 <li><div><h3>문 잠그고 5분</h3>설치가 끝나면 시동을 끄고 문을 잠근 뒤 기다립니다. 화면 장치가 완전히 꺼졌다 켜져야 합니다.</div></li>
-<li><div><h3>앱 하나 설치</h3>차를 휴대폰 핫스팟에 연결하고 Homebrew를 열어 카플레이 앱을 하나 설치합니다.</div></li>
-<li><div><h3>아이폰 다시 연결</h3>앱을 연 상태에서 아이폰을 연결합니다. 작게 나오면 뺐다가 다시 꽂습니다.</div></li></ol>
+<li><div><h3>앱 하나 설치</h3>차를 휴대폰 핫스팟에 연결하고 Homebrew를 열어 전체 화면 앱을 하나 설치합니다.</div></li>
+<li><div><h3>휴대폰 다시 연결</h3>앱을 연 상태에서 휴대폰을 연결합니다. 작게 나오면 뺐다가 다시 꽂습니다.</div></li></ol>
 <p>자세한 순서와 설치 파일은 <a href="https://tykim3493.github.io/SPAppstore-KR/install.html">Sensus Play 설치 가이드</a>에 있습니다. 3단계에서 USB를 빼는지 꽂아 두는지는 안내마다 다르니, 파일을 받은 곳의 설명을 따르세요.</p>
 <h2 class="sub" id="hotspot">차를 휴대폰 핫스팟에 연결하는 방법</h2>
 <p>핫스팟은 휴대폰의 인터넷을 다른 기기와 나눠 쓰는 기능입니다. Homebrew는 앱을 인터넷에서 내려받기 때문에 4단계에서 필요합니다. 집 와이파이가 차까지 닿으면 그것을 써도 됩니다.</p>
@@ -128,10 +129,10 @@ dl{grid-template-columns:1fr}
 <p class="note" style="margin-top:22px">한 번 연결한 휴대폰은 차에 저장됩니다. 다만 차에서 내리면 핫스팟이 꺼지는 휴대폰도 있어, 다음에 쓸 때 다시 켜야 할 수 있습니다. 내려받는 만큼 휴대폰 데이터를 씁니다. 볼보 설명서를 바탕으로 정리했으며, 메뉴 이름은 차마다 다를 수 있습니다.</p></section>
 
 <section id="risk"><h2>화면 장치가 고장 날 수도 있습니다</h2>
-<p>Homebrew, CarPlay Full, Lysview 제작자는 모두 비공식 프로그램을 설치하면 화면 장치가 영구적으로 손상될 수 있고, 그 책임은 지지 않는다고 경고합니다. 잘 쓰고 있다는 후기도 있지만, 앱이 나온 지 얼마 되지 않아 오래 써 본 기록이 없습니다.</p>
+<p>Homebrew, CarPlay Full, Android Auto+, Lysview 제작자는 모두 비공식 프로그램을 설치하면 화면 장치가 영구적으로 손상될 수 있고, 그 책임은 지지 않는다고 경고합니다. 잘 쓰고 있다는 후기도 있지만, 앱이 나온 지 얼마 되지 않아 오래 써 본 기록이 없습니다.</p>
 <div class="three"><div><h3>알려진 문제</h3><p>후방 카메라를 쓴 직후 화면 색이 깨지거나, 멈췄다가 다시 시작됐다는 제보가 Lysview에 있습니다. Sensus Play에서도 생기는지는 확인되지 않았습니다. 처음에는 주차한 상태에서 후방 카메라까지 시험해 보세요.</p></div>
 <div><h3>보증과 서비스센터</h3><p>보증에 영향이 없다고 말할 수 있는 공식 근거는 없습니다. 보증이 남은 차라면 이 점을 먼저 고려하세요. Sensus Play 홈페이지는 점검이나 소프트웨어 업데이트 전에 앱을 정리해 두라고 권합니다.</p></div>
-<div><h3>지울 때는 앱부터</h3><p>카플레이 앱을 먼저 지우고, 그다음 Homebrew 설정 맨 아래의 Homebrew 제거를 누릅니다. 순서가 바뀌면 남은 앱을 지울 방법이 없어집니다. 이 제거 기능은 제작자도 아직 실제 차에서 시험하지 못했다고 밝혔습니다.</p></div></div>
+<div><h3>지울 때는 앱부터</h3><p>전체 화면 앱을 먼저 지우고, 그다음 Homebrew 설정 맨 아래의 Homebrew 제거를 누릅니다. 순서가 바뀌면 남은 앱을 지울 방법이 없어집니다. 이 제거 기능은 제작자도 아직 실제 차에서 시험하지 못했다고 밝혔습니다.</p></div></div>
 <p style="margin-top:22px"><b>복구 파일에 대한 설명이 서로 다릅니다.</b> Sensus Play 홈페이지는 복구 파일(rescue)로 순정 상태로 100% 돌아간다고 안내합니다. 하지만 원본 Homebrew 설명서에는 복구 파일이 자동 실행만 막고 아무것도 지우지 않는다고 적혀 있습니다. 복구 파일만 믿기보다 위의 순서대로 직접 지우는 것이 좋습니다.</p></section>
 
 <section id="faq"><h2>자주 묻는 질문</h2><dl>
@@ -139,7 +140,7 @@ dl{grid-template-columns:1fr}
 <div><dt>무선 카플레이 동글로도 되나요?</dt><dd>전체 화면은 대부분 된다고 안내되어 있습니다. 계기판 지도는 동글 종류에 따라 안 나올 수 있습니다. 문제가 생기면 먼저 케이블로 연결해서 확인해 보세요. <a href="https://tykim3493.github.io/SPAppstore-KR/compat.html">동글별 호환표</a></dd></div>
 <div><dt>돈을 내야 하나요?</dt><dd>이 페이지에서 소개한 앱은 모두 무료입니다. Homebrew는 설치를 대신해 주고 돈을 받는 것도 이용 조건으로 금지합니다. Lysview 제작자가 따로 판매하는 Northdial이라는 유료 앱도 있습니다.</dd></div>
 <div><dt>업데이트할 때마다 USB가 필요한가요?</dt><dd>아니요. 차가 인터넷에 연결되어 있으면 Homebrew에서 바로 업데이트합니다.</dd></div>
-<div><dt>안드로이드폰도 되나요?</dt><dd>Sensus Play와 Lysview는 안드로이드 오토도 전체 화면으로 보여 줍니다. CarPlay Full은 아이폰 전용입니다.</dd></div>
+<div><dt>안드로이드폰도 되나요?</dt><dd>Sensus Play와 Lysview는 안드로이드 오토도 전체 화면으로 보여 줍니다. 안드로이드폰만 쓴다면 Android Auto+도 있습니다. CarPlay Full은 아이폰 전용입니다.</dd></div>
 <div><dt>앞 유리 HUD에도 길 안내가 나오나요?</dt><dd>Sensus Play는 아직 지원하지 않습니다. 제작자가 연구 중이라고 답했습니다.</dd></div>
 <div><dt>후방 카메라나 전화는 그대로 되나요?</dt><dd>차의 후방 카메라와 전화가 우선 표시되고, 끝나면 카플레이로 돌아오도록 만들어져 있습니다. 다만 이때 문제가 생겼다는 제보가 있으니 주차 상태에서 먼저 확인하세요.</dd></div>
 <div><dt>궁금한 점은 어디에 물어보나요?</dt><dd>Sensus Play는 <a href="https://tykim3493.github.io/SPAppstore-KR/feedback.html">홈페이지 게시판</a>에 글을 남기면 제작자가 답변합니다.</dd></div>
@@ -154,7 +155,7 @@ dl{grid-template-columns:1fr}
 <div><dt>오픈 소스</dt><dd>프로그램을 만든 코드가 공개되어 누구나 볼 수 있는 것. 안전을 보장한다는 뜻은 아닙니다.</dd></div>
 </dl></section>
 
-<footer><p>더 알아보기: <a href="https://tykim3493.github.io/SPAppstore-KR/">Sensus Play 홈페이지</a>, <a href="https://openihu.com">OpenIHU</a>, <a href="https://github.com/aaayd/SPAppstore">Homebrew 원본</a>, <a href="https://github.com/aaayd/SPAppstore-Repo">Homebrew Repo</a>, <a href="https://github.com/tykim3493/SPAppstore-KR">Homebrew KR</a>, <a href="https://github.com/nis057489/Sensus_Fullscreen_Carplay">CarPlay Full</a>, <a href="https://github.com/Zephyre195/lysviewv2.0">Lysview</a></p>
+<footer><p>더 알아보기: <a href="https://tykim3493.github.io/SPAppstore-KR/">Sensus Play 홈페이지</a>, <a href="https://openihu.com">OpenIHU</a>, <a href="https://github.com/aaayd/SPAppstore">Homebrew 원본</a>, <a href="https://github.com/aaayd/SPAppstore-Repo">Homebrew Repo</a>, <a href="https://github.com/tykim3493/SPAppstore-KR">Homebrew KR</a>, <a href="https://github.com/nis057489/Sensus_Fullscreen_Carplay">CarPlay Full</a>, <a href="https://github.com/aaayd/SensusAndroidAutoPlus">Android Auto+</a>, <a href="https://github.com/Zephyre195/lysviewv2.0">Lysview</a></p>
 <p class="note">각 앱의 공개 자료와 소스를 읽고 정리했으며, 직접 설치해서 확인한 내용은 아닙니다. 화면 그림은 이해를 돕기 위해 그린 것으로 실제 모습과 다릅니다. 운전 중에는 조작하지 마세요.</p></footer>
 
 <script>{
@@ -172,6 +173,6 @@ ${full?`<rect x="120" y="${b-170}" width="250" height="146" rx="20" fill="#fff"/
 $('pair').innerHTML=[[424,480,'순정','아래쪽 절반 정도'],[56,856,'전체 화면','높이가 약 1.8배']].map((s,i)=>`<figure>${screen(s[0],s[1],'c'+i)}<figcaption>${s[2]}<span>${s[3]}</span></figcaption></figure>`).join('');
 const Y=[16,17,18,19,20,21,22,23],K={a:['v3','3.0'],b:['v32','3.2'],m:['mx','둘 다'],x:['no','–']};
 $('years').innerHTML=`<div class="yr" style="margin-top:22px"><b></b>${Y.map(y=>`<i class="h">${y}년</i>`).join('')}</div>`+[['XC90','aambbbbx'],['S90 · V90','xambbbxx'],['XC60 (2세대)','xxmbbbxx'],['S60 · V60 (신형)','xxxbbbbx'],['XC40 (내연기관)','xxbbbbbx']].map(r=>`<div class="yr"><b>${r[0]}</b>${[...r[1]].map(c=>`<i class="${K[c][0]}">${K[c][1]}</i>`).join('')}</div>`).join('');
-const H=['','맞는 분','계기판 지도','안드로이드폰','언어'];
-$('tb').innerHTML=[['Sensus Play','한국어로 편하게 쓰고 싶은 분. 계기판 분할 화면, 국내 날씨와 뉴스 등 기능이 가장 많습니다.','있음','됨','한국어'],['CarPlay Full','부가 기능 없이 카플레이만 크게 쓰고 싶은 분. 용량이 가장 작습니다.','시험 기능','안 됨','영어'],['Lysview','원본 앱을 쓰고 싶은 분. 주유소와 뉴스는 영국 기준입니다.','없음','됨','영어']].map(r=>`<tr>${r.map((c,i)=>i?`<td data-l="${H[i]}">${c}</td>`:`<th scope="row">${c}</th>`).join('')}</tr>`).join('');
+const H=['','맞는 분','아이폰','안드로이드폰','계기판 지도','언어'];
+$('tb').innerHTML=[['Sensus Play','한국어로 편하게 쓰고 싶은 분. 계기판 분할 화면, 국내 날씨와 뉴스 등 기능이 가장 많습니다.','됨','됨','있음','한국어'],['CarPlay Full','부가 기능 없이 카플레이만 크게 쓰고 싶은 분. 용량이 가장 작습니다.','됨','안 됨','시험 기능','영어'],['Android Auto+','안드로이드폰만 쓰는 분. 케이블이나 와이파이로 연결합니다.','안 됨','됨','있음','영어'],['Lysview','원본 앱을 쓰고 싶은 분. 주유소와 뉴스는 영국 기준입니다.','됨','됨','없음','영어']].map(r=>`<tr>${r.map((c,i)=>i?`<td data-l="${H[i]}">${c}</td>`:`<th scope="row">${c}</th>`).join('')}</tr>`).join('');
 }</script></body></html>
