@@ -50,6 +50,7 @@ nav a{flex:none;padding:12px 0;min-height:44px;color:var(--ink);text-decoration:
 .v3{box-shadow:inset 0 0 0 1px #aaa}.v32{background:#e6e6e6}.mx{border:1px dashed #555}.no{color:var(--soft)}
 table{border-collapse:collapse;width:100%;margin-top:20px;line-height:1.5}
 th,td{text-align:start;vertical-align:top;padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}thead th{border-bottom:2px solid var(--ink);font-size:15px}
+.dates th:first-child{width:7em;white-space:nowrap}
 ol{list-style:none;padding:0;margin-top:26px;display:grid;grid-template-columns:repeat(5,1fr);gap:20px;counter-reset:s}
 ol li{counter-increment:s;border-top:2px solid #111;padding-top:12px;font-size:16px;line-height:1.55}ol li::before{content:counter(s);display:block;font-size:30px;font-weight:700;line-height:1.2}
 dl{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}dt{font-weight:700;font-size:18px;line-height:1.45}dd{margin:4px 0 0}
@@ -169,6 +170,16 @@ dl{grid-template-columns:1fr}
 <li><div><h3>값 확인</h3>그 자리에 순정 크기인 748&nbsp;×&nbsp;480이 있는지 봅니다.</div></li>
 <li><div><h3>변경</h3>748&nbsp;×&nbsp;856으로 바꿉니다. 다음에 연결되는 아이폰부터 이 크기를 전달받습니다.</div></li></ol>
 <p>2번이나 4번에서 예상과 다르면 아무것도 바꾸지 않습니다. 바꾸는 것은 메모리에 있는 값뿐이고, 차에 저장된 DiPO.exe 파일은 그대로입니다.</p></section>
+
+<section id="lysview"><h2>Sensus Play와 Lysview의 관계</h2>
+<p>Sensus Play는 Lysview 2.0.2를 기반으로 만든 파생 앱입니다. 전체 화면 카플레이의 핵심은 그대로 두고, 계기판과 한국용 기능을 따로 발전시키고 있습니다.</p>
+<table class="stack dates"><thead><tr><th>날짜</th><th>Sensus Play</th><th>Lysview</th></tr></thead><tbody>
+<tr><th scope="row">12월 28일</th><td data-l="Sensus Play">1.0.0: Korea Drive라는 이름의 날씨·주유소 앱</td><td data-l="Lysview">2.0.2: 전체 화면 카플레이, 안드로이드 오토, 계기판 지도</td></tr>
+<tr><th scope="row">12월 28일</th><td data-l="Sensus Play">2.0.0: Lysview 2.0.2를 기반으로 다시 만듦</td><td data-l="Lysview">2.0.2 그대로</td></tr>
+<tr><th scope="row">12월 28일</th><td data-l="Sensus Play">2.0.2: 계기판 지도를 유지하고 계속 개선</td><td data-l="Lysview">2.1.0: 계기판 지도를 뺌. 12월 30일에는 Lysview 소개 페이지에 같은 개발자의 유료 앱 Northdial 광고가 올라옴. 계기판 지도와 HUD 길 안내를 포함한다고 소개</td></tr>
+<tr><th scope="row">12월 30일</th><td data-l="Sensus Play">최근 2.2.14까지 Lysview와 따로 계속 업데이트. 계기판 분할 화면, 스마트폰 QR 등을 추가하고, IHU 3.0용 코드는 Lysview에서 가져옴</td><td data-l="Lysview">2.1.0 그대로</td></tr>
+</tbody></table>
+<p style="margin-top:22px">버전별 변화는 <a href="https://tykim3493.github.io/SPAppstore-KR/updates.html">Sensus Play 업데이트 내역</a>에서 볼 수 있습니다.</p></section>
 
 <section id="words"><h2>자주 나오는 용어</h2><dl class="gl">
 <div><dt>Sensus(센서스)</dt><dd>볼보의 화면 시스템 이름. 내비게이션, 음악, 공조, 설정을 담당합니다.</dd></div>
